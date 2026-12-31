@@ -1,0 +1,69 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevhpproject2212"
+		},
+		"Azure Data Lake Storege Gen 2_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage2_accountKey": {
+			"value": ""
+		},
+		"LS_SQLSERVER_DB_password": {
+			"value": ""
+		},
+		"LS_SQL_ADLSSINK_accountKey": {
+			"value": ""
+		},
+		"LS_SRC_SQLSERVER_ADLS_password": {
+			"value": ""
+		},
+		"Azure Data Lake Storege Gen 2_properties_typeProperties_server": {
+			"value": "LAPTOP_MHJP2LVG\\SQLEXPRESS"
+		},
+		"Azure Data Lake Storege Gen 2_properties_typeProperties_database": {
+			"value": "adlsbulkupload"
+		},
+		"Azure Data Lake Storege Gen 2_properties_typeProperties_userName": {
+			"value": "kksonewane"
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://adlsdevhpproject2212.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage2_properties_typeProperties_url": {
+			"value": "https://adlsdevhpproject2212.dfs.core.windows.net/"
+		},
+		"LS_SQLSERVER_DB_properties_typeProperties_server": {
+			"value": "DESKTOP-FTVKUEP\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_DB_properties_typeProperties_database": {
+			"value": "master"
+		},
+		"LS_SQLSERVER_DB_properties_typeProperties_userName": {
+			"value": "KKSONS"
+		},
+		"LS_SQL_ADLSSINK_properties_typeProperties_url": {
+			"value": "https://adlsdevsink2212.dfs.core.windows.net/"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_server": {
+			"value": "LAPTOP_MHJP2LVG\\SQLEXPRESS"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_database": {
+			"value": "VISIONBOARD"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_userName": {
+			"value": "KKSONEWANE"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
