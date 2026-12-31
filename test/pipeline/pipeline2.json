@@ -3,12 +3,15 @@
 	"properties": {
 		"activities": [
 			{
-				"name": "WaitPipeline2",
-				"type": "Wait",
+				"name": "Execute Pipeline1",
+				"type": "ExecutePipeline",
 				"dependsOn": [],
+				"policy": {
+					"secureInput": false
+				},
 				"userProperties": [],
 				"typeProperties": {
-					"waitTimeInSeconds": 1
+					"waitOnCompletion": true
 				}
 			}
 		],
