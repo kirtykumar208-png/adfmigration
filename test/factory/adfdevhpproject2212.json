@@ -1,0 +1,16 @@
+{
+	"name": "adfdevhpproject2212",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "c3dc4b55-7137-4152-a79c-c5fd902e7cc4",
+		"tenantId": "02c8a324-ad61-4060-8b7b-046c6f724c59"
+	}
+}
